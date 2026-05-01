@@ -1,0 +1,25 @@
+AUDIENCE BEHAVIOR REPORT — 2025
+StreamVision Analytics Division
+
+DEMOGRAPHICS
+18-24 age group: 31% of views highest on Mobile.
+25-34 age group: 28% of views highest completion rates.
+35-44 age group: 22% of views prefer Desktop.
+45+ age group: 19% of views highest Smart TV usage.
+
+ENGAGEMENT PATTERNS
+Peak watch hours: 8 PM to 11 PM IST.
+Weekend views 2.3x higher than weekdays.
+Average session duration: 72 minutes.
+Completion rate: 61% overall. Sci-Fi 74%. Comedy 48%.
+
+CITY-WISE ENGAGEMENT
+Mumbai: Highest engagement score 0.91. Strong Drama preference.
+Delhi: High volume moderate engagement 0.78. Sci-Fi dominant.
+Bangalore: Tech-savvy audience. Highest Premium subscription rate.
+Hyderabad: Fast-growing market. 40% YoY increase in new signups.
+
+CHURN INSIGHTS
+23% of Free users churn within 30 days.
+Comedy non-completions correlated with churn spike.
+Recommendation engine improvements reduced churn by 8% in February.

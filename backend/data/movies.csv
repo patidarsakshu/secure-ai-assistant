@@ -1,0 +1,11 @@
+movie_id,title,genre,release_year,budget_usd,rating,total_views
+1,Stellar Run,Sci-Fi,2024,43911206,5.9,2357113
+2,Dark Orbit,Sci-Fi,2024,17434414,6.4,909791
+3,Last Kingdom,Drama,2024,46412533,8.5,4624866
+4,Neon Laugh,Comedy,2024,6834366,7.9,316612
+5,Iron Verdict,Action,2025,2999657,5.9,2001701
+6,Blue Horizon,Drama,2025,34913819,7.9,4758064
+7,Ghost Circuit,Thriller,2025,14343768,8.4,4621300
+8,Laugh Factory,Comedy,2025,29153498,6.4,4993118
+9,Solar Divide,Sci-Fi,2025,19669062,8.7,104515
+10,The Last Petal,Romance,2025,11714555,8.3,2904228
